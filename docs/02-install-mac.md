@@ -46,6 +46,8 @@ npm install -g @anthropic-ai/claude-code
 
 The `-g` flag means "install for every project, not just this one." When the command finishes, the `claude` program will be on your machine.
 
+**Note:** Anthropic now also offers a native installer (`curl -fsSL https://claude.ai/install.sh | bash`) as its recommended install method, which self-updates in the background. The `npm` method above still works fine and fits this kit's flow since you already have `node` from Homebrew — but if you ever hit install trouble, the native installer is worth trying instead.
+
 ## Log in for the first time
 
 Claude Code needs to connect to your Anthropic account. Pick any folder you can write to, move into it, and launch Claude Code:

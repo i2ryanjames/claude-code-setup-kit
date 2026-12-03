@@ -52,7 +52,7 @@ Here is what each piece does:
 Claude Code is built on Node.js, and the safest way to install Node on Ubuntu is through a version manager called **nvm**. The command below downloads and runs the official nvm install script.
 
 ```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash
 ```
 
 This downloads the nvm installer from its official GitHub repository and runs it in your shell. It does not need `sudo` because it installs only into your home folder.
@@ -74,6 +74,8 @@ npm install -g @anthropic-ai/claude-code
 ```
 
 The `-g` flag means "install globally," so Claude Code is available everywhere in your Ubuntu system rather than only in one project.
+
+**Note:** Anthropic now also offers a native installer (`curl -fsSL https://claude.ai/install.sh | bash`) as its recommended install method, which self-updates in the background. The `npm` method above still works fine and fits this kit's flow since you already have `node` from the step above — but if you ever hit install trouble, the native installer is worth trying instead.
 
 ## Step 6: Log in
 

@@ -187,7 +187,7 @@ else
       done
       if [[ "$need_nvm" == 1 ]]; then
         info "installing nvm (Node Version Manager)…"
-        curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash || warn "nvm install had issues"
+        curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash || warn "nvm install had issues"
         export NVM_DIR="$HOME/.nvm"
         # shellcheck disable=SC1091
         [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
