@@ -21,8 +21,10 @@ A Claude subscription comes with usage limits. Every routine question, rough dra
 First, install Ollama. On macOS with Homebrew you can run:
 
 ```bash
-brew install --cask ollama
+brew install --cask ollama-app
 ```
+
+(Homebrew renamed this cask from `ollama` to `ollama-app` — if you see an old guide using the bare `ollama` token, use `ollama-app` instead.)
 
 On Linux, the Ollama install script is the easiest path:
 

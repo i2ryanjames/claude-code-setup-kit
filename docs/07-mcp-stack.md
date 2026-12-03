@@ -39,7 +39,7 @@ This command adds a server named `magic` that uses the 21st.dev AI component bui
 claude mcp add --scope user magic -- env API_KEY=<your-21st-dev-key> npx -y @21st-dev/magic@latest
 ```
 
-**Note:** 21st.dev reset all API keys issued by its old Magic console — if this command reports an invalid key, grab a fresh one from 21st.dev/mcp rather than reusing an old one. The `@21st-dev/magic` package itself still works (it now proxies to 21st.dev's newer unified MCP server), so the command above is still correct.
+**Note:** 21st.dev has moved this tool to a new package, `@21st-dev/cli`. On npm, `@21st-dev/magic` now describes itself as "a compatibility proxy kept for old configs," pointing to `npx @21st-dev/cli@latest init` as the current setup path. The command above still works and old Magic-console API keys were reset, so grab a fresh one from 21st.dev/mcp if yours is rejected — but if you're setting this up for the first time, run `npx @21st-dev/cli@latest init` directly instead of the command below.
 
 ## Adding live docs and browser automation
 
