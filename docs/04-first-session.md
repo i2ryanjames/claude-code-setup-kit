@@ -34,6 +34,8 @@ There are three interaction modes you can switch between:
 
 You cycle between these modes by pressing **Shift+Tab** at the prompt. The current mode is always shown, so you always know what Claude is allowed to do.
 
+**Note:** Newer versions of Claude Code add an additional **Auto mode**, a classifier-based mode that auto-approves routine actions and asks less often. On some accounts it can even be the mode a new terminal session starts in instead of Default ask mode. If your session doesn't look like it's asking before every action, check the mode shown at the prompt and press Shift+Tab to cycle back to Default ask mode while you're still learning the ropes.
+
 ## Step 3: Learn the core slash commands
 
 While a session is running, you can type commands that start with a slash. These are the ones you will use most often.
